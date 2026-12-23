@@ -67,7 +67,7 @@ run = "node dist/cli.js sync"
 [tasks."actual:start"]
 description = "Start a throwaway Actual server on localhost:5006 (its data is deleted on stop)"
 # Same image as the e2e job in .github/workflows/ci.yml; Renovate bumps both with @actual-app/api.
-run = "docker run -d --rm --name actual-plaid-sync-actual -p 127.0.0.1:5006:5006 actualbudget/actual-server:26.9.0@sha256:552beab3dec8c93d46b8b9245612d63c3f123b8a45063a474f53e229b17621d3"
+run = "docker run -d --rm --name actual-plaid-sync-actual -p 127.0.0.1:5006:5006 actualbudget/actual-server:26.11.0@sha256:06cf186569cf58d93e12659ff1a517b65b5b0ebee7050a3991d4bd8a1d398da6"
 
 [tasks."actual:stop"]
 description = "Stop and delete the throwaway Actual server"

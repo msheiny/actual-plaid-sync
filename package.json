@@ -21,7 +21,7 @@
     "format": "biome check --write ."
   },
   "dependencies": {
-    "@actual-app/api": "26.9.0",
+    "@actual-app/api": "26.11.0",
     "commander": "15.0.0",
     "plaid": "47.0.0",
     "yaml": "2.9.1",
