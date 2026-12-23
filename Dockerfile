@@ -7,9 +7,9 @@ FROM docker.io/library/node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7
 # Keep PNPM_VERSION equal to the pnpm version in mise.toml. When bumping, take the checksums from
 # `gh release view v<version> --repo pnpm/pnpm --json assets` (the `digest` of
 # pnpm-linux-x64.tar.gz and pnpm-linux-arm64.tar.gz).
-ARG PNPM_VERSION=12.4.1
-ARG PNPM_SHA256_AMD64=66e9886299085dade56e203ae0e3586f35787f8801a68d33ec07ac17b0de2001
-ARG PNPM_SHA256_ARM64=14f7a3e67d658d4ca8002c2aa0567f27dc5fe056a9f29f98ba7d2bfd6c81591b
+ARG PNPM_VERSION=12.30.1
+ARG PNPM_SHA256_AMD64=49bb526fbc273538be733746d044ac016f20b12c74bf57dd35f5296c433ca2c2
+ARG PNPM_SHA256_ARM64=678a1e17b3c7e2c47222b6b0c64e461bac9aa5a392c093fe86842591a9c48322
 ARG TARGETARCH
 
 # `set -eu` instead of SHELL: Podman's default OCI image format ignores SHELL.
