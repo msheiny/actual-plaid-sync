@@ -132,7 +132,7 @@ Use a server version compatible with the bundled Actual API:
 
 | Project version | Bundled `@actual-app/api` | Actual server series |
 |---|---|---|
-| `0.1.x` | `26.9.0` | `26.9.x` |
+| `0.1.x` | `26.11.0` | `26.11.x` |
 
 A migration mismatch fails with `out-of-sync-migrations` and a hint showing the versions.
 
